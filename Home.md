@@ -1,4 +1,4 @@
-# Welcome to the MyPowerShellStuff wiki!
+# MyPowerShellStuff wiki!
 
 The stuff here is just published to share it with the rest of the world!
 I changed the Copyright for most of the scripts and functions.
@@ -12,6 +12,8 @@ Most of the stuff that you will find here is developed during my projects. So ma
 `if ($Statement) { Write-Output "Code is poetry" }`
 
 Again: You get everything free of charge without any strings attached! But if you find any bug/error/unexpected feature, just open it as an [Issue](https://github.com/jhochwald/MyPowerShellStuff/issues) here!
+
+If you like it: Please feel free to rate it here.
 
 ### Signature
 All Scripts are signed to make it easier for you to use them! If you change/edit them, you should remote the final block of the file you altered...
