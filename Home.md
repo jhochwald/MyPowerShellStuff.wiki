@@ -9,7 +9,8 @@ There is **no Support**! You should check everything before you use it. If you f
 
 Most of the stuff that you will find here is developed during my projects. So many things are not rock solid or even documented well, but they should work!
 
-`{
+```javascript
+{
 	"info": {
 		"Statement": "Code is poetry",
 		"Author": "Joerg Hochwald",
@@ -18,7 +19,8 @@ Most of the stuff that you will find here is developed during my projects. So ma
 		"Support": "https://github.com/jhochwald/MyPowerShellStuff/issues"
 	},
 	"Copyright": "(c) 2012-2015 by Joerg Hochwald. All rights reserved."
-}`
+}
+```
 
 Again: You get everything free of charge without any strings attached! But if you find any bug/error/unexpected feature, just open it as an [Issue](https://github.com/jhochwald/MyPowerShellStuff/issues) here!
 
