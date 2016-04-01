@@ -1,1 +1,1 @@
-Copyright (c) 2012 - 2015 by Joerg Hochwald
+Copyright (c) 2012 - 2016 by Joerg Hochwald
