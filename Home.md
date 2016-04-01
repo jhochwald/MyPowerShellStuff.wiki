@@ -18,7 +18,7 @@ Most of the stuff that you will find here is developed during my projects. So ma
 		"Link": "http://hochwald.net",
 		"Support": "https://github.com/jhochwald/MyPowerShellStuff/issues"
 	},
-	"Copyright": "(c) 2012-2015 by Joerg Hochwald. All rights reserved."
+	"Copyright": "(c) 2012-2016 by Joerg Hochwald. All rights reserved."
 }
 ```
 
